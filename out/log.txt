@@ -1,0 +1,99 @@
+Flutter 3.50.4 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision fd84ba6db8 (8 days ago) • 2026-12-18 15:50:26 -0800
+Engine • hash 6aa67838bbe1e919781ec2a6ce134be17d726f7e (revision 9cd60c2018) (11 days ago) • 2026-12-15 23:03:13.000Z
+Tools • Dart 3.14.4 • DevTools 2.61.0
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+3 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Formatted 17 files (0 changed) in 0.03 seconds.
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+3 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing app...                                                
+No issues found! (ran in 8.4s)
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+3 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart
+00:00 +0: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: a failed first load can be retried
+00:00 +1: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: bidding asks for login first, then shows who leads
+00:01 +2: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: a bid below the minimum is stopped in the app
+00:01 +3: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: another person's bid appears by itself
+00:02 +4: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: a finished auction cannot be bid on
+00:02 +5: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: fits a small phone with large text
+00:02 +6: loading /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart
+00:03 +6: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: rupees use Indian digit grouping
+00:03 +7: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: time left is short and readable
+00:03 +8: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: the server's reason for refusing a bid is kept
+00:03 +9: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: a reply that is not what we expect becomes a clear error
+00:03 +10: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: a lost connection becomes a clear error
+00:03 +11: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: the token is sent after login and forgotten after logout
+00:03 +12: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: closing an item closes its live connection
+00:03 +13: loading /home/runner/work/bidkaro/bidkaro/app/test/server_test.dart
+00:04 +13: /home/runner/work/bidkaro/bidkaro/app/test/server_test.dart: two people bid on a new item and see each other live
+  Skip: needs a running server
+00:04 +13 ~1: loading /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart
+00:04 +13 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: a slow old search cannot replace a newer one
+00:04 +14 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: a failed refresh keeps the old list
+00:04 +15 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: a live update changes the price
+00:04 +16 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: an old reply cannot replace a newer live update
+00:04 +17 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: live updates reconnect and catch up
+00:04 +18 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: a double tap sends one bid
+00:04 +19 ~1: All tests passed!
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+3 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+
+::group::✅ Passing tests
+✅ /home/runner/work/bidkaro/bidkaro/app/test/server_test.dart: two people bid on a new item and see each other live
+::endgroup::
+
+🎉 1 test passed.
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+3 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Compiling lib/main.dart for the Web...                          
+Wasm dry run succeeded. Consider building and testing your application with the `--wasm` flag. See docs for more info: https://docs.flutter.dev/platform-integration/web/wasm
+Use --no-wasm-dry-run to disable these warnings.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 2840 bytes (99.8% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Compiling lib/main.dart for the Web...                             58.9s
+✓ Built build/web
+Caught exception: Already watching path: /home/runner/work/bidkaro/bidkaro/app/android
+Running Gradle task 'assembleRelease'...                          238.5s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (49.8MB)
+total 48684
+drwxr-xr-x 2 runner runner     4096 Dec 26 16:55 .
+drwxr-xr-x 8 runner runner     4096 Dec 26 16:55 ..
+-rw-r--r-- 1 runner runner 49837403 Dec 26 16:55 app-release.apk
+-rw-r--r-- 1 runner runner       40 Dec 26 16:55 app-release.apk.sha1
+console Injecting <script> tag. Using callback.
+console [.WebGL-0x31140494d200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console [.WebGL-0x31140494d200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console [.WebGL-0x31140494d200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console [.WebGL-0x31140494d200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+meera bid on Titan automatic watch 4600
