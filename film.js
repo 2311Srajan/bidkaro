@@ -1,0 +1,18 @@
+const {chromium}=require('playwright');const fs=require('fs');
+(async()=>{const O=process.env.OUT;const b=await chromium.launch();const p=await b.newPage({viewport:{width:390,height:844},deviceScaleFactor:2});
+const api=(path,body,t)=>fetch('http://localhost:3000/api'+path,{method:'POST',headers:{'Content-Type':'application/json',...(t&&{Authorization:'Bearer '+t})},body:JSON.stringify(body)}).then(r=>r.json());
+const w=ms=>new Promise(r=>setTimeout(r,ms));
+await p.goto('http://localhost:5000');await w(9000);
+const m=await api('/login',{email:'meera@example.com',password:'demo-pass-123'});
+fs.mkdirSync(O+'/f');const t0=Date.now();let on=true;const frames=[],marks=[];
+const mark=n=>marks.push([n,(Date.now()-t0)/1000]);
+const loop=(async()=>{let i=0;while(on){const t=(Date.now()-t0)/1000;const buf=await p.screenshot({type:'jpeg',quality:88});const last=frames.at(-1);
+ const f=`f/${String(i).padStart(4,'0')}.jpg`;fs.writeFileSync(O+'/'+f,buf);frames.push([f,t]);i++;await w(40);}})();
+mark('list');await w(3500);
+await p.mouse.click(180,210);mark('item');await w(4000);
+const r=await api('/items/3/bids',{amount:4600},m.token);console.log('rival',r.currentPrice??r);mark('rival');await w(4500);
+await p.mouse.click(317,254);mark('login');await w(1500);
+await p.mouse.click(195,104);await w(300);await p.keyboard.type('ravi@example.com',{delay:50});await p.mouse.click(195,176);await w(300);await p.keyboard.type('demo-pass-123',{delay:50});await w(700);
+await p.keyboard.press('Enter');mark('bid');await w(5500);
+await p.mouse.click(28,28);await w(1200);await p.mouse.click(310,28);mark('mybids');await w(4500);mark('end');
+on=false;await loop;fs.writeFileSync(O+'/data.json',JSON.stringify({frames,marks}));console.log(frames.length,'frames');await b.close()})().catch(e=>{console.error(e);process.exit(1)});
