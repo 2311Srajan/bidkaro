@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:bidkaro/data/api.dart';
@@ -68,5 +69,20 @@ void main() {
     api.logout();
     await api.items();
     expect(sent, [null, 'Bearer abc', null]);
+  });
+
+  test('closing an item closes its live connection', () async {
+    var closed = false;
+    final body = StreamController<List<int>>(onCancel: () => closed = true);
+    final api = Api(
+      baseUrl: 'http://test',
+      client: MockClient.streaming(
+        (_, _) async => http.StreamedResponse(body.stream, 200),
+      ),
+    );
+    final live = api.watch(1).listen((_) {});
+    await pumpEventQueue();
+    await live.cancel();
+    expect(closed, isTrue);
   });
 }

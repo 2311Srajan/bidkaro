@@ -97,10 +97,9 @@ class ItemCubit extends Cubit<ItemState> {
   }
 
   @override
-  Future<void> close() {
+  Future<void> close() async {
     _reconnect?.cancel();
-    // Not awaited: cancelling waits for the open connection to finish.
-    unawaited(_live?.cancel());
+    await _live?.cancel(); // also closes the connection to the server
     return super.close();
   }
 }

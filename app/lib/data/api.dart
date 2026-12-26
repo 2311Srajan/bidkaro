@@ -84,20 +84,20 @@ class Api {
 
   /// Sends the item again every time someone bids on it.
   /// The server keeps the response open and writes one `data:` line per change.
-  Stream<Item> watch(int itemId) async* {
+  /// Built from stream steps, not `async*`: cancelling an `async*` stream that is
+  /// waiting for data does nothing until the next event, so closing the page
+  /// would leave the connection open.
+  Stream<Item> watch(int itemId) {
     final request = http.Request('GET', _uri('/api/items/$itemId/live'));
-    final response = await _client.send(request).timeout(timeout);
-    if (response.statusCode != 200) {
-      throw const ApiException('Live updates are not available');
-    }
-    final lines = response.stream
+    return Stream.fromFuture(_client.send(request).timeout(timeout))
+        .asyncExpand<List<int>>((response) {
+          if (response.statusCode == 200) return response.stream;
+          throw const ApiException('Live updates are not available');
+        })
         .transform(utf8.decoder)
-        .transform(const LineSplitter());
-    await for (final line in lines) {
-      if (line.startsWith('data: ')) {
-        yield _item(jsonDecode(line.substring(6)));
-      }
-    }
+        .transform(const LineSplitter())
+        .where((line) => line.startsWith('data: '))
+        .map((line) => _item(jsonDecode(line.substring(6))));
   }
 
   Future<User> _signIn(String path, Map<String, dynamic> body) => _send(

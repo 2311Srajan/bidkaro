@@ -55,9 +55,9 @@ class _ItemView extends StatelessWidget {
           style: const TextStyle(color: soft),
         ),
         const SizedBox(height: 20),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          crossAxisAlignment: CrossAxisAlignment.end,
+        Wrap(
+          alignment: WrapAlignment.spaceBetween,
+          crossAxisAlignment: WrapCrossAlignment.end,
           children: [
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,

@@ -191,28 +191,28 @@ class ItemCard extends StatelessWidget {
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(fontWeight: FontWeight.w600),
                   ),
-                  const SizedBox(height: 4),
-                  Text(
-                    bidCountText(item.bidCount),
-                    style: const TextStyle(color: soft),
+                  const SizedBox(height: 6),
+                  // Wrap, not Row: large text moves to the next line.
+                  Wrap(
+                    spacing: 12,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      Text(
+                        rupees(item.price),
+                        style: const TextStyle(
+                          fontWeight: FontWeight.w700,
+                          fontSize: 16,
+                        ),
+                      ),
+                      Text(
+                        bidCountText(item.bidCount),
+                        style: const TextStyle(color: soft),
+                      ),
+                      Countdown(item: item),
+                    ],
                   ),
                 ],
               ),
-            ),
-            const SizedBox(width: 12),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.end,
-              children: [
-                Text(
-                  rupees(item.price),
-                  style: const TextStyle(
-                    fontWeight: FontWeight.w700,
-                    fontSize: 16,
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Countdown(item: item),
-              ],
             ),
           ],
         ),
