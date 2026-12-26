@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: bidkaro
+      POSTGRES_PASSWORD: bidkaro
+      POSTGRES_DB: bidkaro
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bidkaro"]
+      interval: 2s
+      retries: 15
+  api:
+    build: server
+    environment:
+      DATABASE_URL: postgres://bidkaro:bidkaro@db:5432/bidkaro
+    ports: ["3000:3000"]
+    depends_on:
+      db: { condition: service_healthy }
