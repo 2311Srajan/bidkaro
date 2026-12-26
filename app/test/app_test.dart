@@ -87,7 +87,9 @@ void main() {
     tester.platformDispatcher.textScaleFactorTestValue = 1.5;
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearAllTestValues);
-    api.list = [sampleItem(title: 'A long name for an old film camera', price: 9999999)];
+    api.list = [
+      sampleItem(title: 'A long name for an old film camera', price: 9999999),
+    ];
     api.current = sampleItem(price: 9999999, bids: 12, leader: 3);
     await start(tester);
     await tester.tap(find.textContaining('A long name'));

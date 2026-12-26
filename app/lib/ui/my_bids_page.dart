@@ -21,9 +21,9 @@ class _MyBidsPageState extends State<MyBidsPage> {
   }
 
   Future<void> _open(int itemId) async {
-    await Navigator.of(context).push(
-      MaterialPageRoute<void>(builder: (_) => ItemPage(itemId: itemId)),
-    );
+    await Navigator.of(
+      context,
+    ).push(MaterialPageRoute<void>(builder: (_) => ItemPage(itemId: itemId)));
     if (mounted) _reload();
   }
 

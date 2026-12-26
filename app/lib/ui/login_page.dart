@@ -62,8 +62,7 @@ class _LoginPageState extends State<LoginPage> {
             TextFormField(
               controller: _name,
               decoration: const InputDecoration(labelText: 'Name'),
-              validator: (v) =>
-                  v!.trim().length < 2 ? 'Enter your name' : null,
+              validator: (v) => v!.trim().length < 2 ? 'Enter your name' : null,
             ),
             const SizedBox(height: 16),
           ],

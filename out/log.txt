@@ -1,0 +1,336 @@
+Flutter 3.50.4 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision fd84ba6db8 (8 days ago) • 2026-12-18 15:50:26 -0800
+Engine • hash 6aa67838bbe1e919781ec2a6ce134be17d726f7e (revision 9cd60c2018) (11 days ago) • 2026-12-15 23:03:13.000Z
+Tools • Dart 3.14.4 • DevTools 2.61.0
+Recreating project ....
+  .idea/modules.xml (created)
+  .idea/workspace.xml (created)
+  .idea/libraries/KotlinJavaRuntime.xml (created)
+  .idea/libraries/Dart_SDK.xml (created)
+  .idea/runConfigurations/main_dart.xml (created)
+  android/build.gradle.kts (created)
+  android/bidkaro_android.iml (created)
+  android/app/build.gradle.kts (created)
+  android/app/src/main/kotlin/com/srajan/bidkaro/MainActivity.kt (created)
+  bidkaro.iml (created)
+  web/favicon.png (created)
+  web/index.html (created)
+  web/manifest.json (created)
+  web/icons/Icon-maskable-512.png (created)
+  web/icons/Icon-maskable-192.png (created)
+  web/icons/Icon-192.png (created)
+  web/icons/Icon-512.png (created)
+  .gitignore (created)
+  android/.gitignore (created)
+  android/app/src/debug/AndroidManifest.xml (created)
+  android/app/src/main/res/drawable-v21/launch_background.xml (created)
+  android/app/src/main/res/mipmap-hdpi/ic_launcher.png (created)
+  android/app/src/main/res/mipmap-mdpi/ic_launcher.png (created)
+  android/app/src/main/res/values-night/styles.xml (created)
+  android/app/src/main/res/mipmap-xhdpi/ic_launcher.png (created)
+  android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png (created)
+  android/app/src/main/res/drawable/launch_background.xml (created)
+  android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png (created)
+  android/app/src/main/res/values/styles.xml (created)
+  android/app/src/main/AndroidManifest.xml (created)
+  android/app/src/profile/AndroidManifest.xml (created)
+  android/gradle/wrapper/gradle-wrapper.properties (created)
+  android/gradle.properties (created)
+  android/settings.gradle.kts (created)
+  README.md (created)
+  test/widget_test.dart (created)
+Got dependencies.
+Upgrading analysis_options.yaml to exclude build and platform directories.
+Wrote 39 files.
+
+All done!
+You can find general documentation for Flutter at: https://docs.flutter.dev/
+Detailed API documentation is available at: https://api.flutter.dev/
+If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
+In order to run your application, type:
+
+  $ flutter run
+
+Your application code is in ./lib/main.dart.
+
+Resolving dependencies...
+Downloading packages...
++ bloc 9.2.3
++ cupertino_ui 1.1.8
++ flutter_bloc 9.1.4
++ flutter_lints 6.0.0
++ flutter_localizations 0.0.0 from sdk flutter
++ http 1.7.0
++ http_parser 4.1.3
++ intl 0.20.3
++ lints 6.1.0
+  material_color_utilities 0.13.0 (0.13.1 available)
++ material_ui 1.14.0
++ nested 1.0.0
++ provider 6.1.6
+  test_api 0.7.14 (0.7.16 available)
++ typed_data 1.4.0
+  vector_math 2.4.3 (2.4.4 available)
++ web 1.1.2
+Changed 14 dependencies!
+3 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+3 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Formatted lib/cubit/items_cubit.dart
+Formatted lib/data/api.dart
+Formatted lib/ui/login_page.dart
+Formatted lib/ui/my_bids_page.dart
+Formatted test/app_test.dart
+Formatted 17 files (5 changed) in 0.04 seconds.
+Analyzing app...                                                
+No issues found! (ran in 9.5s)
+00:00 +0: loading /home/runner/work/bidkaro/bidkaro/app/test/server_test.dart
+00:00 +0: /home/runner/work/bidkaro/bidkaro/app/test/server_test.dart: two people bid on a new item and see each other live
+  Skip: needs a running server
+00:00 +0 ~1: loading /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart
+00:01 +0 ~1: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: rupees use Indian digit grouping
+00:01 +1 ~1: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: time left is short and readable
+00:01 +2 ~1: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: the server's reason for refusing a bid is kept
+00:01 +3 ~1: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: a reply that is not what we expect becomes a clear error
+00:01 +4 ~1: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: a lost connection becomes a clear error
+00:01 +5 ~1: /home/runner/work/bidkaro/bidkaro/app/test/data_test.dart: the token is sent after login and forgotten after logout
+00:01 +6 ~1: loading /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart
+00:02 +6 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: a slow old search cannot replace a newer one
+00:02 +7 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: a failed refresh keeps the old list
+00:02 +8 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: a live update changes the price
+00:02 +9 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: an old reply cannot replace a newer live update
+00:02 +10 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: live updates reconnect and catch up
+00:02 +11 ~1: /home/runner/work/bidkaro/bidkaro/app/test/cubit_test.dart: a double tap sends one bid
+00:02 +12 ~1: loading /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart
+00:09 +12 ~1: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: a failed first load can be retried
+00:09 +13 ~1: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: bidding asks for login first, then shows who leads
+00:10 +14 ~1: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: a bid below the minimum is stopped in the app
+00:11 +15 ~1: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: another person's bid appears by itself
+00:11 +16 ~1: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: a finished auction cannot be bid on
+00:11 +17 ~1: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: fits a small phone with large text
+
+Warning: A call to tap() with finder "Found 1 widget with text containing A long name: [
+  Text("A long name for an old film camera", inherit: true, weight: 600, overflow: ellipsis, maxLines: 2, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+]" derived an Offset (Offset(84.0, 232.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderParagraph#644ba relayoutBoundary=up18
+The hit test result at that offset is: HitTestResult(RenderPointerListener#729a3@Offset(68.0, 44.0), RenderSemanticsAnnotations#19267@Offset(68.0, 44.0), RenderMouseRegion#65372@Offset(68.0, 44.0), RenderSemanticsAnnotations#9822e@Offset(68.0, 44.0), RenderSemanticsAnnotations#febff@Offset(68.0, 44.0), _RenderInkFeatures#cec0e@Offset(68.0, 44.0), RenderCustomPaint#c72e3@Offset(68.0, 44.0), RenderPhysicalShape#afe17@Offset(68.0, 44.0), RenderPadding#1a089@Offset(68.0, 44.0), RenderSemanticsAnnotations#c7a50@Offset(68.0, 44.0), RenderRepaintBoundary#c8fb6@Offset(68.0, 44.0), RenderIndexedSemantics#5e783@Offset(68.0, 44.0), RenderSliverList@(mainAxis: 44.0, crossAxis: 68.0), RenderSliverPadding@(mainAxis: 44.0, crossAxis: 84.0), RenderViewport#352a5@Offset(84.0, 44.0), RenderIgnorePointer#833a1@Offset(84.0, 44.0), RenderSemanticsAnnotations#1cb80@Offset(84.0, 44.0), RenderPointerListener#35c78@Offset(84.0, 44.0), RenderSemanticsGestureHandler#2f737@Offset(84.0, 44.0), RenderPointerListener#5e653@Offset(84.0, 44.0), _RenderScrollSemantics#a78f4@Offset(84.0, 44.0), RenderClipRect#78028@Offset(84.0, 44.0), RenderStack#a1208@Offset(84.0, 44.0), RenderFlex#6134d@Offset(84.0, 44.0), RenderFlex#a88a1@Offset(84.0, 176.0), RenderCustomMultiChildLayoutBox#0aee3@Offset(84.0, 232.0), _RenderInkFeatures#3fa8f@Offset(84.0, 232.0), RenderPhysicalModel#e48f2@Offset(84.0, 232.0), RenderSemanticsAnnotations#56dac@Offset(84.0, 232.0), RenderRepaintBoundary#8a074@Offset(84.0, 232.0), RenderIgnorePointer#85670@Offset(84.0, 232.0), _RenderSnapshotWidget#94ad7@Offset(84.0, 232.0), RenderAnimatedOpacity#b5991@Offset(84.0, 232.0), _RenderSnapshotWidget#7d1c6@Offset(84.0, 232.0), RenderAnimatedOpacity#6726b@Offset(84.0, 232.0), _RenderColoredBox#aa272@Offset(84.0, 232.0), _RenderSnapshotWidget#be6f2@Offset(84.0, 232.0), RenderAnimatedOpacity#05b42@Offset(84.0, 232.0), RenderIgnorePointer#fad45@Offset(84.0, 232.0), _RenderSnapshotWidget#5c7b3@Offset(84.0, 232.0), RenderAnimatedOpacity#509b8@Offset(84.0, 232.0), RenderRepaintBoundary#bf95f@Offset(84.0, 232.0), RenderSemanticsAnnotations#a2092@Offset(84.0, 232.0), RenderOffstage#7c721@Offset(84.0, 232.0), RenderSemanticsAnnotations#acf5a@Offset(84.0, 232.0), _RenderTheater#9ad36@Offset(84.0, 232.0), RenderAbsorbPointer#da2b2@Offset(84.0, 232.0), RenderPointerListener#60222@Offset(84.0, 232.0), RenderSemanticsAnnotations#ca1c3@Offset(84.0, 232.0), RenderSemanticsAnnotations#b3256@Offset(84.0, 232.0), RenderSemanticsAnnotations#4660b@Offset(84.0, 232.0), RenderSemanticsAnnotations#086ff@Offset(84.0, 232.0), RenderTapRegionSurface#b2093@Offset(84.0, 232.0), RenderSemanticsAnnotations#22752@Offset(84.0, 232.0), RenderSemanticsAnnotations#29a6d@Offset(84.0, 232.0), HitTestEntry<HitTestTarget>#f99d0(_ReusableRenderView#fcf20), HitTestEntry<HitTestTarget>#dced2(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///home/runner/work/bidkaro/bidkaro/app/test/app_test.dart:95:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+#6      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 49 pixels on the right.
+
+The relevant error-causing widget was:
+  Row Row:file:///home/runner/work/bidkaro/bidkaro/app/lib/ui/items_page.dart:177:16
+
+The overflowing RenderFlex has an orientation of Axis.horizontal.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#b2215 relayoutBoundary=up16 OVERFLOWING:
+  creator: Row ← Padding ← Listener ← RawGestureDetector ← GestureDetector ← Semantics ←
+    DefaultSelectionStyle ← Builder ← MouseRegion ← Semantics ← _FocusInheritedScope ← Focus ← ⋯
+  parentData: offset=Offset(14.0, 14.0) (can use size)
+  constraints: BoxConstraints(w=260.0, 0.0<=h<=Infinity)
+  size: Size(260.0, 334.0)
+  direction: horizontal
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: center
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 279 pixels on the right.
+
+The relevant error-causing widget was:
+  Row Row:file:///home/runner/work/bidkaro/bidkaro/app/lib/ui/item_page.dart:58:9
+
+The overflowing RenderFlex has an orientation of Axis.horizontal.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#29219 relayoutBoundary=up5 OVERFLOWING:
+  creator: Row ← RepaintBoundary ← IndexedSemantics ← _SelectionKeepAlive ←
+    NotificationListener<KeepAliveNotification> ← KeepAlive ← AutomaticKeepAlive ← KeyedSubtree ←
+    SliverList ← SliverPadding ← Viewport ← IgnorePointer-[GlobalKey#6f8d7] ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=280.0, 0.0<=h<=Infinity)
+  size: Size(280.0, 94.0)
+  direction: horizontal
+  mainAxisAlignment: spaceBetween
+  mainAxisSize: max
+  crossAxisAlignment: end
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +17 ~1 -1: /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: fits a small phone with large text [E]
+  Test failed. See exception logs above.
+  The test description was: fits a small phone with large text
+  
+00:11 +17 ~1 -1: Some tests failed.
+
+Failing tests:
+  /home/runner/work/bidkaro/bidkaro/app/test/app_test.dart: fits a small phone with large text
+
+::group::❌ /home/runner/work/bidkaro/bidkaro/app/test/server_test.dart: two people bid on a new item and see each other live (failed)
+TimeoutException after 0:00:30.000000: Test timed out after 30 seconds. See https://pub.dev/packages/test#timeouts
+dart:isolate  _RawReceivePort._handleMessage
+::endgroup::
+
+::error::0 tests passed, 1 failed.
+Compiling lib/main.dart for the Web...                          
+Wasm dry run succeeded. Consider building and testing your application with the `--wasm` flag. See docs for more info: https://docs.flutter.dev/platform-integration/web/wasm
+Use --no-wasm-dry-run to disable these warnings.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 2840 bytes (99.8% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Compiling lib/main.dart for the Web...                             64.8s
+✓ Built build/web
+Running Gradle task 'assembleRelease'...                        
+Loading package information...                                                  
+Loading local repository...                                                     
+[                                       ] 3% Loading local repository...        
+[                                       ] 3% Fetch remote repository...         
+[=                                      ] 3% Fetch remote repository...         
+[=                                      ] 4% Fetch remote repository...         
+[=                                      ] 5% Fetch remote repository...         
+[==                                     ] 5% Fetch remote repository...         
+[==                                     ] 6% Fetch remote repository...         
+[==                                     ] 7% Fetch remote repository...         
+[==                                     ] 7% Computing updates...               
+[===                                    ] 8% Computing updates...               
+[===                                    ] 10% Computing updates...              
+[===                                    ] 10% Installing NDK (Side by side) 28.2
+[===                                    ] 10% Downloading android-ndk-r28c-linux
+[====                                   ] 10% Downloading android-ndk-r28c-linux
+[====                                   ] 11% Downloading android-ndk-r28c-linux
+[====                                   ] 12% Downloading android-ndk-r28c-linux
+[=====                                  ] 13% Downloading android-ndk-r28c-linux
+[=====                                  ] 14% Downloading android-ndk-r28c-linux
+[=====                                  ] 15% Downloading android-ndk-r28c-linux
+[======                                 ] 15% Downloading android-ndk-r28c-linux
+[======                                 ] 16% Downloading android-ndk-r28c-linux
+[======                                 ] 17% Downloading android-ndk-r28c-linux
+[=======                                ] 18% Downloading android-ndk-r28c-linux
+[=======                                ] 19% Downloading android-ndk-r28c-linux
+[=======                                ] 20% Downloading android-ndk-r28c-linux
+[========                               ] 20% Downloading android-ndk-r28c-linux
+[========                               ] 21% Downloading android-ndk-r28c-linux
+[========                               ] 22% Downloading android-ndk-r28c-linux
+[=========                              ] 23% Downloading android-ndk-r28c-linux
+[=========                              ] 24% Downloading android-ndk-r28c-linux
+[=========                              ] 25% Downloading android-ndk-r28c-linux
+[==========                             ] 25% Downloading android-ndk-r28c-linux
+[==========                             ] 26% Downloading android-ndk-r28c-linux
+[==========                             ] 27% Downloading android-ndk-r28c-linux
+[===========                            ] 28% Downloading android-ndk-r28c-linux
+[===========                            ] 29% Downloading android-ndk-r28c-linux
+[===========                            ] 30% Downloading android-ndk-r28c-linux
+[============                           ] 30% Downloading android-ndk-r28c-linux
+[============                           ] 31% Downloading android-ndk-r28c-linux
+[============                           ] 32% Downloading android-ndk-r28c-linux
+[============                           ] 33% Downloading android-ndk-r28c-linux
+[============                           ] 33% Unzipping...                      
+[============                           ] 33% Unzipping... android-ndk-r28c/    
+[============                           ] 33% Unzipping... android-ndk-r28c/READ
+[=============                          ] 33% Unzipping... android-ndk-r28c/READ
+[=============                          ] 33% Unzipping... android-ndk-r28c/meta
+[=============                          ] 33% Unzipping... android-ndk-r28c/shad
+[=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+[=============                          ] 33% Unzipping... android-ndk-r28c/wrap
+[=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+[=============                          ] 33% Unzipping... android-ndk-r28c/tool
+[=============                          ] 34% Unzipping... android-ndk-r28c/tool
+[=============                          ] 35% Unzipping... android-ndk-r28c/tool
+[==============                         ] 35% Unzipping... android-ndk-r28c/tool
+[==============                         ] 36% Unzipping... android-ndk-r28c/tool
+[==============                         ] 37% Unzipping... android-ndk-r28c/tool
+[===============                        ] 38% Unzipping... android-ndk-r28c/tool
+[===============                        ] 39% Unzipping... android-ndk-r28c/tool
+[===============                        ] 40% Unzipping... android-ndk-r28c/tool
+[================                       ] 40% Unzipping... android-ndk-r28c/tool
+[================                       ] 41% Unzipping... android-ndk-r28c/tool
+[================                       ] 42% Unzipping... android-ndk-r28c/tool
+[=================                      ] 43% Unzipping... android-ndk-r28c/tool
+[=================                      ] 44% Unzipping... android-ndk-r28c/tool
+[=================                      ] 45% Unzipping... android-ndk-r28c/tool
+[==================                     ] 45% Unzipping... android-ndk-r28c/tool
+[==================                     ] 46% Unzipping... android-ndk-r28c/tool
+[==================                     ] 47% Unzipping... android-ndk-r28c/tool
+[===================                    ] 48% Unzipping... android-ndk-r28c/tool
+[===================                    ] 49% Unzipping... android-ndk-r28c/tool
+[===================                    ] 50% Unzipping... android-ndk-r28c/tool
+[====================                   ] 50% Unzipping... android-ndk-r28c/tool
+[====================                   ] 51% Unzipping... android-ndk-r28c/tool
+[====================                   ] 52% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 53% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 54% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 54% Unzipping... android-ndk-r28c/buil
+[=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+[=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+[=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+[=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+[=====================                  ] 54% Unzipping... android-ndk-r28c/pyth
+[=====================                  ] 54% Unzipping... android-ndk-r28c/preb
+[=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+[=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+[=====================                  ] 54% Unzipping... android-ndk-r28c/simp
+[=====================                  ] 55% Unzipping... android-ndk-r28c/simp
+[=====================                  ] 55% Unzipping... android-ndk-r28c/CHAN
+[=======================================] 100% Unzipping... android-ndk-r28c/CHA
+
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 3008 bytes (99.8% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Caught exception: Already watching path: /home/runner/work/bidkaro/bidkaro/app/android
+Running Gradle task 'assembleRelease'...                          311.1s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (49.8MB)
+total 48684
+drwxr-xr-x 2 runner runner     4096 Dec 26 16:46 .
+drwxr-xr-x 8 runner runner     4096 Dec 26 16:46 ..
+-rw-r--r-- 1 runner runner 49837371 Dec 26 16:46 app-release.apk
+-rw-r--r-- 1 runner runner       40 Dec 26 16:46 app-release.apk.sha1
+console Injecting <script> tag. Using callback.
+console [.WebGL-0x2e8c0444e400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console [.WebGL-0x2e8c0444e400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console [.WebGL-0x2e8c0444e400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console [.WebGL-0x2e8c0444e400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+meera bid 1200

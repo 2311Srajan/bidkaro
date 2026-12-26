@@ -4,12 +4,7 @@ import '../data/api.dart';
 import '../data/item.dart';
 
 class ItemsState {
-  const ItemsState({
-    this.items,
-    this.error,
-    this.search = '',
-    this.category,
-  });
+  const ItemsState({this.items, this.error, this.search = '', this.category});
 
   /// Null until the first load succeeds.
   final List<Item>? items;

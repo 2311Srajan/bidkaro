@@ -32,14 +32,14 @@ class Api {
   /// Set after login. Kept in memory only, so closing the app logs out.
   String? _token;
 
-  Future<List<Item>> items({String search = '', String? category}) =>
-      _send('GET', '/api/items', query: {
-        if (search.isNotEmpty) 'search': search,
-        'category': ?category,
-      }, read: (json) => _list(json, Item.fromJson));
+  Future<List<Item>> items({String search = '', String? category}) => _send(
+    'GET',
+    '/api/items',
+    query: {if (search.isNotEmpty) 'search': search, 'category': ?category},
+    read: (json) => _list(json, Item.fromJson),
+  );
 
-  Future<Item> item(int id) =>
-      _send('GET', '/api/items/$id', read: _item);
+  Future<Item> item(int id) => _send('GET', '/api/items/$id', read: _item);
 
   Future<Item> placeBid(int itemId, int amount) => _send(
     'POST',
@@ -69,11 +69,8 @@ class Api {
     read: _item,
   );
 
-  Future<List<MyBid>> myBids() => _send(
-    'GET',
-    '/api/me/bids',
-    read: (json) => _list(json, MyBid.fromJson),
-  );
+  Future<List<MyBid>> myBids() =>
+      _send('GET', '/api/me/bids', read: (json) => _list(json, MyBid.fromJson));
 
   Future<User> login(String email, String password) =>
       _signIn('/api/login', {'email': email, 'password': password});
@@ -115,7 +112,8 @@ class Api {
     },
   );
 
-  static Item _item(Object? json) => Item.fromJson(json as Map<String, dynamic>);
+  static Item _item(Object? json) =>
+      Item.fromJson(json as Map<String, dynamic>);
 
   static List<T> _list<T>(
     Object? json,
