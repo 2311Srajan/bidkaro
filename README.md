@@ -2,6 +2,8 @@
 
 A small app for buying and selling second-hand items by bidding. **Flutter** app, **Node.js + Express** API, **PostgreSQL** database.
 
+[Watch the 30-second demo](docs/demo.mp4), recorded from the web build.
+
 | Items | Someone else bids: the price changes by itself | Your bid | My bids |
 |---|---|---|---|
 | ![Items](docs/items.png) | ![Live price](docs/live.png) | ![Highest bidder](docs/bid.png) | ![My bids](docs/my-bids.png) |
