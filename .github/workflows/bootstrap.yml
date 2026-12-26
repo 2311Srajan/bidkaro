@@ -1,0 +1,48 @@
+name: bootstrap
+on: { push: { branches: [setup] } }
+permissions: { contents: write }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgres:16
+        env: { POSTGRES_USER: bidkaro, POSTGRES_PASSWORD: bidkaro, POSTGRES_DB: bidkaro }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U bidkaro" --health-interval 2s --health-retries 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, cache: true }
+      - name: go
+        run: |
+          mkdir out; set +e
+          (cd server && npm ci && node src/seed.js && (nohup node src/server.js > ../out/api.log 2>&1 &))
+          cd app
+          flutter --version > ../out/log.txt
+          if [ ! -d android ]; then
+            flutter create --platforms=android,web --org com.srajan --project-name bidkaro . >> ../out/log.txt 2>&1
+            rm -f test/widget_test.dart README.md
+            flutter pub add flutter_bloc http material_ui dev:flutter_lints >> ../out/log.txt 2>&1
+          fi
+          flutter pub get >> ../out/log.txt 2>&1
+          dart format lib test >> ../out/log.txt
+          flutter analyze >> ../out/log.txt 2>&1
+          flutter test --reporter expanded >> ../out/log.txt 2>&1
+          flutter test --run-skipped -t server --dart-define=API_URL=http://localhost:3000 >> ../out/log.txt 2>&1
+          flutter build web --dart-define=API_URL=http://localhost:3000 >> ../out/log.txt 2>&1
+          flutter build apk --release >> ../out/log.txt 2>&1
+          ls -la build/app/outputs/flutter-apk >> ../out/log.txt
+          (cd build/web && nohup python3 -m http.server 5000 >/dev/null 2>&1 &)
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1
+          cp $GITHUB_WORKSPACE/shots.js . && OUT=$GITHUB_WORKSPACE/out node shots.js >> $GITHUB_WORKSPACE/out/log.txt 2>&1
+      - name: push results
+        if: always()
+        run: |
+          git config user.name "Srajan Mishra"; git config user.email 09srajanmishra@gmail.com
+          git checkout -B results
+          git add -A && git add -f out && git commit -qm results && git push -f origin results
