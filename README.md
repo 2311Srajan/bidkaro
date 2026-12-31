@@ -1,5 +1,7 @@
 # BidKaro
 
+**Author:** Srajan Mishra ([GitHub](https://github.com/2311Srajan) · [LinkedIn](https://linkedin.com/in/srajanmishra23))
+
 A small app for buying and selling second-hand items by bidding. **Flutter** app, **Node.js + Express** API, **PostgreSQL** database.
 
 [Watch the 30-second demo](https://drive.google.com/file/d/12aVy5KeWvSv6BcZeJPJSSoKf8-p1UqU4/view), recorded from the web build.
